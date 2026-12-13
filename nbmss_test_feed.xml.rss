@@ -7,7 +7,7 @@
     <language>en-us</language>
     <copyright>Copyright 2026 </copyright>
     <lastBuildDate>Sat, 12 Dec 2026 12:15:00 -0700</lastBuildDate>
-    <pubDate>Sat, 12 Dec 2026 12:15:00 -0700</pubDate>
+    <pubDate>Sat, 12 Dec 2026 12:25:00 -0700</pubDate>
     <docs>https://cyber.harvard.edu/rss/rss.html</docs>
     <webMaster>ackdot1@deeptht.armory.com</webMaster>
     <ttl>60</ttl>
@@ -74,7 +74,7 @@
         <description>NBMSS - 2026-Dec 12 pt1</description>
         <enclosure url="https://kfjc.org/archives/2612120900h_robert_emmett.mp3" length="67201527" type="audio/mpeg"/>
         <category>Music</category>
-        <pubDate>Sat, 12 Dec 2026 10:30:00 -0700</pubDate>
+        <pubDate>Sat, 12 Dec 2026 10:35:00 -0700</pubDate>
         <itunes:author>Robert Emmett and KFJC.org</itunes:author>
         <itunes:explicit>false</itunes:explicit>
         <itunes:subtitle>NBMSS - Part 1 from Dec 12, 2026</itunes:subtitle>
@@ -85,11 +85,11 @@
     <item>
         <title>NBMSS-2026.12.12-Pt2</title>
         <link>https://www.kfjc.org/listen/archives</link>
-        <guid>https://kfjc.org/archives/2612121000h_robert_emmett.mp3</guid>
+        <guid>https://kfjc.org/archives/2612121000h_carson_street.mp3</guid>
         <description>NBMSS - 2026-Dec 12 pt2</description>
-        <enclosure url="https://kfjc.org/archives/2612121000h_robert_emmett.mp3" length="67201527" type="audio/mpeg"/>
+        <enclosure url="https://kfjc.org/archives/2612121000h_carson_street.mp3" length="67201527" type="audio/mpeg"/>
         <category>Music</category>
-        <pubDate>Sat, 12 Dec 2026 11:30:00 -0700</pubDate>
+        <pubDate>Sat, 12 Dec 2026 11:35:00 -0700</pubDate>
         <itunes:author>Robert Emmett and KFJC.org</itunes:author>
         <itunes:explicit>false</itunes:explicit>
         <itunes:subtitle>NBMSS - Part 2 from Dec 12, 2026 </itunes:subtitle>
@@ -104,7 +104,7 @@
         <description>NBMSS - 2026-Dec 12 pt3</description>
         <enclosure url="https://kfjc.org/archives/2612121100h_robert_emmett.mp3" length="67201527" type="audio/mpeg"/>
         <category>Music</category>
-        <pubDate>Sat, 12 Dec 2026 12:30:00 -0700</pubDate>
+        <pubDate>Sat, 12 Dec 2026 12:35:00 -0700</pubDate>
         <itunes:author>Robert Emmett and KFJC.org</itunes:author>
         <itunes:explicit>false</itunes:explicit>
         <itunes:subtitle>NBMSS - Part 3 from Dec 12, 2026 </itunes:subtitle>
